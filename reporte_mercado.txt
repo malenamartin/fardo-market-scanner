@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-11-28  16:45:48               ║
+║                  Generado: 2026-11-29  16:52:03               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,7 +10,7 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. Core Updates, Ranking Feedback, Google-Agent & WordPress – SEO Pulse via @sejournal, @MattGSouthern
+  1. One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern
      Fecha : Sat, 28 Nov 2026 13:00:00 +0000
      URL   : https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/
   2. Know What To Fix Before Scaling AI Agents For AEO In 2027 via @sejournal, @hethr_campbell
@@ -23,41 +23,41 @@
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. This new sports app is designed specifically for women’s sports
-     Fecha : Sat, 28 Nov 2026 16:43:39 +0000
-     URL   : https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/
-  2. Sakana AI’s CEO says its homegrown models are about more than Japan’s national security
-     Fecha : Sat, 28 Nov 2026 14:00:00 +0000
-     URL   : https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
-  3. Nvidia hits pause on chip shipments to Southeast Asia
-     Fecha : Thu, 26 Nov 2026 20:03:54 +0000
-     URL   : https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
+  1. Rocket, an Indian rival to Lovable and Replit, is shutting down
+     Fecha : Sun, 29 Nov 2026 15:36:00 +0000
+     URL   : https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
+  2. The best gadgets to gift the readers in your life this holiday season
+     Fecha : Sun, 29 Nov 2026 15:04:15 +0000
+     URL   : https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/
+  3. Iran reportedly used Starlink in military operations against U.S.
+     Fecha : Sat, 28 Nov 2026 22:28:01 +0000
+     URL   : https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. overads.io
-     Fecha : 2026-10-20T00:29:52-07:00
-     URL   : https://www.producthunt.com/products/overads-io
-  2. GrayPass
-     Fecha : 2026-11-11T08:07:09-08:00
-     URL   : https://www.producthunt.com/products/graypass
-  3. Slopie
-     Fecha : 2026-11-16T18:25:31-08:00
-     URL   : https://www.producthunt.com/products/slopie
+  1. Earth Now
+     Fecha : 2026-11-13T05:24:22-08:00
+     URL   : https://www.producthunt.com/products/earth-now
+  2. GLM-5.4
+     Fecha : 2026-11-23T02:05:45-08:00
+     URL   : https://www.producthunt.com/products/z-ai
+  3. ContentIn for Agents
+     Fecha : 2026-11-14T02:37:22-08:00
+     URL   : https://www.producthunt.com/products/contentin
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Android’s DIY widgets are a bit of vibe-coding fun
+  1. Samsung is testing a feature that changes the angle of photos you’ve already taken
+     Fecha : 2026-11-28T13:54:58-05:00
+     URL   : https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
+  2. Android’s DIY widgets are a bit of vibe-coding fun
      Fecha : 2026-11-27T09:00:00-05:00
      URL   : https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini
-  2. 42 state AGs are trying to stop Character.AI from selling users’ chats
+  3. 42 state AGs are trying to stop Character.AI from selling users’ chats
      Fecha : 2026-11-26T04:54:40-05:00
      URL   : https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats
-  3. Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future
-     Fecha : 2026-11-25T16:51:26-05:00
-     URL   : https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-11-28  16:45:48
+  Fin del reporte  ·  2026-11-29  16:52:03
 ═════════════════════════════════════════════════════════════════

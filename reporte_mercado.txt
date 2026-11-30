@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-11-29  16:52:03               ║
+║                  Generado: 2026-11-30  21:06:56               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern
-     Fecha : Sat, 28 Nov 2026 13:00:00 +0000
-     URL   : https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/
-  2. Know What To Fix Before Scaling AI Agents For AEO In 2027 via @sejournal, @hethr_campbell
-     Fecha : Fri, 27 Nov 2026 22:41:34 +0000
-     URL   : https://www.searchenginejournal.com/know-what-to-fix-before-scaling-ai-agents-for-aeo-in-2027/598837/
-  3. Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note via @sejournal, @MattGSouthern
-     Fecha : Fri, 27 Nov 2026 20:26:24 +0000
-     URL   : https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/
+  1. Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe
+     Fecha : Mon, 30 Nov 2026 20:00:19 +0000
+     URL   : https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/
+  2. Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern
+     Fecha : Mon, 30 Nov 2026 18:57:17 +0000
+     URL   : https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/
+  3. Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern
+     Fecha : Mon, 30 Nov 2026 17:30:50 +0000
+     URL   : https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Rocket, an Indian rival to Lovable and Replit, is shutting down
-     Fecha : Sun, 29 Nov 2026 15:36:00 +0000
-     URL   : https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
-  2. The best gadgets to gift the readers in your life this holiday season
-     Fecha : Sun, 29 Nov 2026 15:04:15 +0000
-     URL   : https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/
-  3. Iran reportedly used Starlink in military operations against U.S.
-     Fecha : Sat, 28 Nov 2026 22:28:01 +0000
-     URL   : https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/
+  1. Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis
+     Fecha : Mon, 30 Nov 2026 20:59:55 +0000
+     URL   : https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/
+  2. OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.
+     Fecha : Mon, 30 Nov 2026 20:09:28 +0000
+     URL   : https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/
+  3. Automattic’s troubles continue with more layoffs, sources say
+     Fecha : Mon, 30 Nov 2026 19:14:57 +0000
+     URL   : https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Earth Now
-     Fecha : 2026-11-13T05:24:22-08:00
-     URL   : https://www.producthunt.com/products/earth-now
-  2. GLM-5.4
-     Fecha : 2026-11-23T02:05:45-08:00
-     URL   : https://www.producthunt.com/products/z-ai
-  3. ContentIn for Agents
-     Fecha : 2026-11-14T02:37:22-08:00
-     URL   : https://www.producthunt.com/products/contentin
+  1. Velocity CMS
+     Fecha : 2026-11-29T09:22:35-08:00
+     URL   : https://www.producthunt.com/products/velocity-cms
+  2. Parallel AI for Google Ads
+     Fecha : 2026-11-29T18:55:07-08:00
+     URL   : https://www.producthunt.com/products/parallel-4
+  3. DeskFit
+     Fecha : 2026-11-18T20:08:43-08:00
+     URL   : https://www.producthunt.com/products/deskfit
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Samsung is testing a feature that changes the angle of photos you’ve already taken
-     Fecha : 2026-11-28T13:54:58-05:00
-     URL   : https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
-  2. Android’s DIY widgets are a bit of vibe-coding fun
-     Fecha : 2026-11-27T09:00:00-05:00
-     URL   : https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini
-  3. 42 state AGs are trying to stop Character.AI from selling users’ chats
-     Fecha : 2026-11-26T04:54:40-05:00
-     URL   : https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats
+  1. The College Board says SAT test taker data was breached with help from AI
+     Fecha : 2026-11-30T15:32:52-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach
+  2. OpenAI countersues Apple for allegedly stealing trade secrets
+     Fecha : 2026-11-30T14:14:07-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit
+  3. Apple’s improving Siri AI responses through licensing deals with several news publishers
+     Fecha : 2026-11-30T10:15:41-05:00
+     URL   : https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-11-29  16:52:03
+  Fin del reporte  ·  2026-11-30  21:06:56
 ═════════════════════════════════════════════════════════════════

@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-11-30  21:06:56               ║
+║                  Generado: 2026-12-02  05:37:30               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe
-     Fecha : Mon, 30 Nov 2026 20:00:19 +0000
-     URL   : https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/
-  2. Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern
-     Fecha : Mon, 30 Nov 2026 18:57:17 +0000
-     URL   : https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/
-  3. Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern
-     Fecha : Mon, 30 Nov 2026 17:30:50 +0000
-     URL   : https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/
+  1. Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check via @sejournal, @MattGSouthern
+     Fecha : Tue, 01 Dec 2026 21:12:15 +0000
+     URL   : https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/
+  2. Complete Crawler List For AI User-Agents (Nov 2026) via @sejournal, @vahandev
+     Fecha : Tue, 01 Dec 2026 20:00:22 +0000
+     URL   : https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/
+  3. Digital PR Is Not Link Building – 6 Habits To Drop
+     Fecha : Tue, 01 Dec 2026 18:00:32 +0000
+     URL   : https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis
-     Fecha : Mon, 30 Nov 2026 20:59:55 +0000
-     URL   : https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/
-  2. OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.
-     Fecha : Mon, 30 Nov 2026 20:09:28 +0000
-     URL   : https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/
-  3. Automattic’s troubles continue with more layoffs, sources say
-     Fecha : Mon, 30 Nov 2026 19:14:57 +0000
-     URL   : https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/
+  1. The unfolding Jensen Huang scandal: a timeline
+     Fecha : Tue, 01 Dec 2026 23:45:58 +0000
+     URL   : https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+  2. You can now use Claude by talking to your Apple Watch
+     Fecha : Tue, 01 Dec 2026 23:25:16 +0000
+     URL   : https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/
+  3. Tariffs and taxes push battery prices up, but maybe not for long
+     Fecha : Tue, 01 Dec 2026 23:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Velocity CMS
-     Fecha : 2026-11-29T09:22:35-08:00
-     URL   : https://www.producthunt.com/products/velocity-cms
-  2. Parallel AI for Google Ads
-     Fecha : 2026-11-29T18:55:07-08:00
-     URL   : https://www.producthunt.com/products/parallel-4
-  3. DeskFit
-     Fecha : 2026-11-18T20:08:43-08:00
-     URL   : https://www.producthunt.com/products/deskfit
+  1. slsh.it
+     Fecha : 2026-11-24T12:01:28-08:00
+     URL   : https://www.producthunt.com/products/slsh-it
+  2. Chores with Friends
+     Fecha : 2026-11-16T17:03:01-08:00
+     URL   : https://www.producthunt.com/products/chores-with-friends
+  3. DripRaven
+     Fecha : 2026-11-10T00:11:13-08:00
+     URL   : https://www.producthunt.com/products/dripraven
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. The College Board says SAT test taker data was breached with help from AI
-     Fecha : 2026-11-30T15:32:52-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach
-  2. OpenAI countersues Apple for allegedly stealing trade secrets
-     Fecha : 2026-11-30T14:14:07-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit
-  3. Apple’s improving Siri AI responses through licensing deals with several news publishers
-     Fecha : 2026-11-30T10:15:41-05:00
-     URL   : https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc
+  1. Google will allow you to opt out of AI training without losing your search history
+     Fecha : 2026-12-01T17:15:33-05:00
+     URL   : https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history
+  2. Anthropic seemed poised to end privacy — then its research dropped
+     Fecha : 2026-12-01T16:07:43-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped
+  3. Google reportedly plans to ‘fundamentally shift’ Search with AI
+     Fecha : 2026-12-01T15:45:10-05:00
+     URL   : https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-11-30  21:06:56
+  Fin del reporte  ·  2026-12-02  05:37:30
 ═════════════════════════════════════════════════════════════════

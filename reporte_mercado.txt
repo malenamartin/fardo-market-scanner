@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-04  16:49:08               ║
+║                  Generado: 2026-12-05  16:58:53               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern
-     Fecha : Fri, 04 Dec 2026 15:20:38 +0000
-     URL   : https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/
-  2. Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe
-     Fecha : Fri, 04 Dec 2026 15:00:45 +0000
-     URL   : https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/
-  3. Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern
-     Fecha : Fri, 04 Dec 2026 13:00:00 +0000
-     URL   : https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/
+  1. Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern
+     Fecha : Sat, 05 Dec 2026 13:00:00 +0000
+     URL   : https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/
+  2. Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc
+     Fecha : Fri, 04 Dec 2026 20:00:06 +0000
+     URL   : https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/
+  3. Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes
+     Fecha : Fri, 04 Dec 2026 18:00:00 +0000
+     URL   : https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)
-     Fecha : Fri, 04 Dec 2026 14:29:53 +0000
-     URL   : https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/
-  2. Data centers and startups face big changes with new permitting bill
-     Fecha : Fri, 04 Dec 2026 14:14:01 +0000
-     URL   : https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/
-  3. The biggest obstacle to runaway AI is paying for compute
-     Fecha : Fri, 04 Dec 2026 13:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/
+  1. Jensen Huang does not recall
+     Fecha : Sat, 05 Dec 2026 16:45:11 +0000
+     URL   : https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
+  2. Pebble’s $75 ring puts AI agents at your fingertips
+     Fecha : Sat, 05 Dec 2026 16:15:00 +0000
+     URL   : https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/
+  3. 8 more iPhone Duo apps that put its foldable screen to good use
+     Fecha : Sat, 05 Dec 2026 15:18:36 +0000
+     URL   : https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Deeta
-     Fecha : 2026-12-03T11:55:44-08:00
-     URL   : https://www.producthunt.com/products/deeta
-  2. Pictory
-     Fecha : 2026-11-27T09:12:04-08:00
-     URL   : https://www.producthunt.com/products/pictory
-  3. SoduWork
-     Fecha : 2026-11-03T03:31:14-08:00
-     URL   : https://www.producthunt.com/products/soduwork
+  1. Automono
+     Fecha : 2026-11-18T12:56:21-08:00
+     URL   : https://www.producthunt.com/products/automono
+  2. Notion Notetaker
+     Fecha : 2026-12-01T09:14:30-08:00
+     URL   : https://www.producthunt.com/products/notion
+  3. Wispr Flow Canto-2
+     Fecha : 2026-11-24T11:13:18-08:00
+     URL   : https://www.producthunt.com/products/wisprflow
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. DoorDash systems were hacked using ‘automated AI tools’
+  1. How to train your robot, with Odyssey CEO Oliver Cameron
+     Fecha : 2026-12-05T10:00:00-05:00
+     URL   : https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+  2. Trump is flip-flopping on Jensen Huang — or is he?
+     Fecha : 2026-12-04T13:45:03-05:00
+     URL   : https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
+  3. DoorDash systems were hacked using ‘automated AI tools’
      Fecha : 2026-12-04T08:57:34-05:00
      URL   : https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
-  2. AI video can now reframe reality, making it harder than ever to tell what’s real
-     Fecha : 2026-12-04T07:00:00-05:00
-     URL   : https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat
-  3. Silicon Valley, is this your king?
-     Fecha : 2026-12-03T18:15:00-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-04  16:49:08
+  Fin del reporte  ·  2026-12-05  16:58:53
 ═════════════════════════════════════════════════════════════════

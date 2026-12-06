@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-05  16:58:53               ║
+║                  Generado: 2026-12-06  16:56:32               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -23,41 +23,41 @@
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Jensen Huang does not recall
-     Fecha : Sat, 05 Dec 2026 16:45:11 +0000
-     URL   : https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
-  2. Pebble’s $75 ring puts AI agents at your fingertips
-     Fecha : Sat, 05 Dec 2026 16:15:00 +0000
-     URL   : https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/
-  3. 8 more iPhone Duo apps that put its foldable screen to good use
-     Fecha : Sat, 05 Dec 2026 15:18:36 +0000
-     URL   : https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/
+  1. Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
+     Fecha : Sun, 06 Dec 2026 16:32:36 +0000
+     URL   : https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+  2. Done obsessing over Spotify Wrapped? Meet the copycats
+     Fecha : Sun, 06 Dec 2026 16:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/
+  3. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+     Fecha : Sat, 05 Dec 2026 20:22:40 +0000
+     URL   : https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Automono
-     Fecha : 2026-11-18T12:56:21-08:00
-     URL   : https://www.producthunt.com/products/automono
-  2. Notion Notetaker
-     Fecha : 2026-12-01T09:14:30-08:00
-     URL   : https://www.producthunt.com/products/notion
-  3. Wispr Flow Canto-2
-     Fecha : 2026-11-24T11:13:18-08:00
-     URL   : https://www.producthunt.com/products/wisprflow
+  1. Mira
+     Fecha : 2026-11-18T01:34:41-08:00
+     URL   : https://www.producthunt.com/products/mirasim
+  2. Spyfolio
+     Fecha : 2026-12-05T13:10:38-08:00
+     URL   : https://www.producthunt.com/products/spyfolio
+  3. Qwen4-35B-A3B
+     Fecha : 2026-12-03T20:34:02-08:00
+     URL   : https://www.producthunt.com/products/qwen3
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. How to train your robot, with Odyssey CEO Oliver Cameron
-     Fecha : 2026-12-05T10:00:00-05:00
-     URL   : https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
-  2. Trump is flip-flopping on Jensen Huang — or is he?
-     Fecha : 2026-12-04T13:45:03-05:00
-     URL   : https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
-  3. DoorDash systems were hacked using ‘automated AI tools’
-     Fecha : 2026-12-04T08:57:34-05:00
-     URL   : https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+  1. YouTube is demonetizing AI music
+     Fecha : 2026-12-06T11:21:15-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+  2. Brooklyn art space faces backlash after hosting Palantir holiday party
+     Fecha : 2026-12-05T17:46:47-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+  3. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography
+     Fecha : 2026-12-05T14:49:32-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-05  16:58:53
+  Fin del reporte  ·  2026-12-06  16:56:32
 ═════════════════════════════════════════════════════════════════

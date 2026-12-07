@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-06  16:56:32               ║
+║                  Generado: 2026-12-07  21:39:35               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern
-     Fecha : Sat, 05 Dec 2026 13:00:00 +0000
-     URL   : https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/
-  2. Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc
-     Fecha : Fri, 04 Dec 2026 20:00:06 +0000
-     URL   : https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/
-  3. Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes
-     Fecha : Fri, 04 Dec 2026 18:00:00 +0000
-     URL   : https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/
+  1. Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson
+     Fecha : Mon, 07 Dec 2026 20:58:04 +0000
+     URL   : https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/
+  2. Forget Google Zero, The Real Threat Is Discover Zero
+     Fecha : Mon, 07 Dec 2026 20:00:30 +0000
+     URL   : https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/
+  3. More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic
+     Fecha : Mon, 07 Dec 2026 18:00:44 +0000
+     URL   : https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
-     Fecha : Sun, 06 Dec 2026 16:32:36 +0000
-     URL   : https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
-  2. Done obsessing over Spotify Wrapped? Meet the copycats
-     Fecha : Sun, 06 Dec 2026 16:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/
-  3. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
-     Fecha : Sat, 05 Dec 2026 20:22:40 +0000
-     URL   : https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+  1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up
+     Fecha : Mon, 07 Dec 2026 21:23:35 +0000
+     URL   : https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
+  2. Suno wants to redefine what counts as AI-generated music with new label
+     Fecha : Mon, 07 Dec 2026 20:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/
+  3. Meet the quantum diamond microscope — it could soon peer inside your brain
+     Fecha : Mon, 07 Dec 2026 19:56:22 +0000
+     URL   : https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Mira
-     Fecha : 2026-11-18T01:34:41-08:00
-     URL   : https://www.producthunt.com/products/mirasim
-  2. Spyfolio
-     Fecha : 2026-12-05T13:10:38-08:00
-     URL   : https://www.producthunt.com/products/spyfolio
-  3. Qwen4-35B-A3B
-     Fecha : 2026-12-03T20:34:02-08:00
-     URL   : https://www.producthunt.com/products/qwen3
+  1. Opaline
+     Fecha : 2026-12-06T12:27:39-08:00
+     URL   : https://www.producthunt.com/products/rudel
+  2. Featurebase
+     Fecha : 2026-12-03T05:00:49-08:00
+     URL   : https://www.producthunt.com/products/featurebase
+  3. Virtual Audio Cable
+     Fecha : 2026-12-06T09:47:18-08:00
+     URL   : https://www.producthunt.com/products/virtual-audio-cable
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. YouTube is demonetizing AI music
-     Fecha : 2026-12-06T11:21:15-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
-  2. Brooklyn art space faces backlash after hosting Palantir holiday party
-     Fecha : 2026-12-05T17:46:47-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
-  3. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography
-     Fecha : 2026-12-05T14:49:32-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+  1. Nvidia, Microsoft, and OpenAI team up to connect AI agents
+     Fecha : 2026-12-07T13:26:12-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+  2. Welcome to the age of AI paranoia
+     Fecha : 2026-12-07T07:30:00-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia
+  3. Apple could build an App Store for AI agents
+     Fecha : 2026-12-06T14:11:59-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-06  16:56:32
+  Fin del reporte  ·  2026-12-07  21:39:35
 ═════════════════════════════════════════════════════════════════

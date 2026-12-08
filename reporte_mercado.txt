@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-07  21:39:35               ║
+║                  Generado: 2026-12-08  20:11:56               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson
-     Fecha : Mon, 07 Dec 2026 20:58:04 +0000
-     URL   : https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/
-  2. Forget Google Zero, The Real Threat Is Discover Zero
-     Fecha : Mon, 07 Dec 2026 20:00:30 +0000
-     URL   : https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/
-  3. More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic
-     Fecha : Mon, 07 Dec 2026 18:00:44 +0000
-     URL   : https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/
+  1. The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality
+     Fecha : Tue, 08 Dec 2026 18:00:40 +0000
+     URL   : https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/
+  2. Google Ads Is Getting Nano Banana 3, Google’s New Image Model via @sejournal, @MattGSouthern
+     Fecha : Tue, 08 Dec 2026 17:00:22 +0000
+     URL   : https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/
+  3. ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing
+     Fecha : Tue, 08 Dec 2026 15:00:46 +0000
+     URL   : https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up
-     Fecha : Mon, 07 Dec 2026 21:23:35 +0000
-     URL   : https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
-  2. Suno wants to redefine what counts as AI-generated music with new label
-     Fecha : Mon, 07 Dec 2026 20:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/
-  3. Meet the quantum diamond microscope — it could soon peer inside your brain
-     Fecha : Mon, 07 Dec 2026 19:56:22 +0000
-     URL   : https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/
+  1. Interesting fact: Nvidia took Enron’s place on the S&P 500
+     Fecha : Tue, 08 Dec 2026 20:08:46 +0000
+     URL   : https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/
+  2. Anthropic bans use of Claude to research vulnerabilities in widely used encryption
+     Fecha : Tue, 08 Dec 2026 19:45:07 +0000
+     URL   : https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+  3. Quiver debuts a newsreader that uses AI to organize articles by topic
+     Fecha : Tue, 08 Dec 2026 18:04:02 +0000
+     URL   : https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Opaline
-     Fecha : 2026-12-06T12:27:39-08:00
-     URL   : https://www.producthunt.com/products/rudel
-  2. Featurebase
-     Fecha : 2026-12-03T05:00:49-08:00
-     URL   : https://www.producthunt.com/products/featurebase
-  3. Virtual Audio Cable
-     Fecha : 2026-12-06T09:47:18-08:00
-     URL   : https://www.producthunt.com/products/virtual-audio-cable
+  1. Yarkr
+     Fecha : 2026-12-07T00:56:22-08:00
+     URL   : https://www.producthunt.com/products/yarkr
+  2. redu.cloud Sandboxes
+     Fecha : 2026-12-07T07:18:42-08:00
+     URL   : https://www.producthunt.com/products/redu-cloud
+  3. Gopu
+     Fecha : 2026-12-01T22:31:54-08:00
+     URL   : https://www.producthunt.com/products/gopu
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Nvidia, Microsoft, and OpenAI team up to connect AI agents
-     Fecha : 2026-12-07T13:26:12-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
-  2. Welcome to the age of AI paranoia
-     Fecha : 2026-12-07T07:30:00-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia
-  3. Apple could build an App Store for AI agents
-     Fecha : 2026-12-06T14:11:59-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+  1. DOJ links Megaspeed to alleged Nvidia chip smuggling
+     Fecha : 2026-12-08T14:40:46-05:00
+     URL   : https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
+  2. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
+     Fecha : 2026-12-08T13:21:20-05:00
+     URL   : https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
+  3. Canva’s new AI agent can design across its entire platform
+     Fecha : 2026-12-08T13:00:00-05:00
+     URL   : https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-07  21:39:35
+  Fin del reporte  ·  2026-12-08  20:11:56
 ═════════════════════════════════════════════════════════════════

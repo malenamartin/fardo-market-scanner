@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-08  20:11:56               ║
+║                  Generado: 2026-12-09  23:17:53               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality
-     Fecha : Tue, 08 Dec 2026 18:00:40 +0000
-     URL   : https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/
-  2. Google Ads Is Getting Nano Banana 3, Google’s New Image Model via @sejournal, @MattGSouthern
-     Fecha : Tue, 08 Dec 2026 17:00:22 +0000
-     URL   : https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/
-  3. ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing
-     Fecha : Tue, 08 Dec 2026 15:00:46 +0000
-     URL   : https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/
+  1. November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites via @sejournal, @marie_haynes
+     Fecha : Wed, 09 Dec 2026 20:00:30 +0000
+     URL   : https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/
+  2. Why Does AI Recommend Different Brands In Different Languages?
+     Fecha : Wed, 09 Dec 2026 18:00:56 +0000
+     URL   : https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/
+  3. The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI via @sejournal, @billhunt
+     Fecha : Wed, 09 Dec 2026 15:00:40 +0000
+     URL   : https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Interesting fact: Nvidia took Enron’s place on the S&P 500
-     Fecha : Tue, 08 Dec 2026 20:08:46 +0000
-     URL   : https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/
-  2. Anthropic bans use of Claude to research vulnerabilities in widely used encryption
-     Fecha : Tue, 08 Dec 2026 19:45:07 +0000
-     URL   : https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
-  3. Quiver debuts a newsreader that uses AI to organize articles by topic
-     Fecha : Tue, 08 Dec 2026 18:04:02 +0000
-     URL   : https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/
+  1. Former product chief at X launches trust infrastructure startup called Foil
+     Fecha : Wed, 09 Dec 2026 22:26:39 +0000
+     URL   : https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/
+  2. AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z
+     Fecha : Wed, 09 Dec 2026 22:19:32 +0000
+     URL   : https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/
+  3. Nvidia has reduced CEO Jensen Huang’s salary to $1
+     Fecha : Wed, 09 Dec 2026 21:48:56 +0000
+     URL   : https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Yarkr
-     Fecha : 2026-12-07T00:56:22-08:00
-     URL   : https://www.producthunt.com/products/yarkr
-  2. redu.cloud Sandboxes
-     Fecha : 2026-12-07T07:18:42-08:00
-     URL   : https://www.producthunt.com/products/redu-cloud
-  3. Gopu
-     Fecha : 2026-12-01T22:31:54-08:00
-     URL   : https://www.producthunt.com/products/gopu
+  1. Solid
+     Fecha : 2026-12-08T12:24:48-08:00
+     URL   : https://www.producthunt.com/products/solid-3
+  2. Termi
+     Fecha : 2026-12-08T09:51:12-08:00
+     URL   : https://www.producthunt.com/products/termi-3
+  3. Little Snitch 7
+     Fecha : 2026-12-07T16:03:41-08:00
+     URL   : https://www.producthunt.com/products/launchbar-6
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. DOJ links Megaspeed to alleged Nvidia chip smuggling
-     Fecha : 2026-12-08T14:40:46-05:00
-     URL   : https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
-  2. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
-     Fecha : 2026-12-08T13:21:20-05:00
-     URL   : https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
-  3. Canva’s new AI agent can design across its entire platform
-     Fecha : 2026-12-08T13:00:00-05:00
-     URL   : https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch
+  1. Matthew Prince’s security warning has turned X into crypto vs. Cloudflare
+     Fecha : 2026-12-09T13:20:18-05:00
+     URL   : https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare
+  2. The transition to post-quantum cryptography is urgent but confusing
+     Fecha : 2026-12-09T12:34:17-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing
+  3. Google is rolling out its Gemini AI agent for work
+     Fecha : 2026-12-09T09:30:00-05:00
+     URL   : https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-08  20:11:56
+  Fin del reporte  ·  2026-12-09  23:17:53
 ═════════════════════════════════════════════════════════════════

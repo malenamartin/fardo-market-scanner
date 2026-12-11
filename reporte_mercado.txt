@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-09  23:17:53               ║
+║                  Generado: 2026-12-11  01:22:18               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites via @sejournal, @marie_haynes
-     Fecha : Wed, 09 Dec 2026 20:00:30 +0000
-     URL   : https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/
-  2. Why Does AI Recommend Different Brands In Different Languages?
-     Fecha : Wed, 09 Dec 2026 18:00:56 +0000
-     URL   : https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/
-  3. The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI via @sejournal, @billhunt
-     Fecha : Wed, 09 Dec 2026 15:00:40 +0000
-     URL   : https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/
+  1. 11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW
+     Fecha : Thu, 10 Dec 2026 20:00:09 +0000
+     URL   : https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/
+  2. Google Lets Gemini In Chrome Apply Saved Skills On Its Own via @sejournal, @MattGSouthern
+     Fecha : Thu, 10 Dec 2026 18:00:19 +0000
+     URL   : https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/
+  3. How Do You Make Value-Based Bidding Work For Lead Gen? via @sejournal, @navahf
+     Fecha : Thu, 10 Dec 2026 17:00:42 +0000
+     URL   : https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Former product chief at X launches trust infrastructure startup called Foil
-     Fecha : Wed, 09 Dec 2026 22:26:39 +0000
-     URL   : https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/
-  2. AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z
-     Fecha : Wed, 09 Dec 2026 22:19:32 +0000
-     URL   : https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/
-  3. Nvidia has reduced CEO Jensen Huang’s salary to $1
-     Fecha : Wed, 09 Dec 2026 21:48:56 +0000
-     URL   : https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/
+  1. Nvidia’s stock gives back its Huang bump entirely
+     Fecha : Fri, 11 Dec 2026 00:55:42 +0000
+     URL   : https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
+  2. It shouldn’t be this easy to launch an online smear campaign
+     Fecha : Thu, 10 Dec 2026 23:08:36 +0000
+     URL   : https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
+  3. StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4
+     Fecha : Thu, 10 Dec 2026 22:56:36 +0000
+     URL   : https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Solid
-     Fecha : 2026-12-08T12:24:48-08:00
-     URL   : https://www.producthunt.com/products/solid-3
-  2. Termi
-     Fecha : 2026-12-08T09:51:12-08:00
-     URL   : https://www.producthunt.com/products/termi-3
-  3. Little Snitch 7
-     Fecha : 2026-12-07T16:03:41-08:00
-     URL   : https://www.producthunt.com/products/launchbar-6
+  1. Bond
+     Fecha : 2026-12-08T19:00:50-08:00
+     URL   : https://www.producthunt.com/products/bond-12
+  2. Ideogram 4.6 Dev
+     Fecha : 2026-12-09T09:01:27-08:00
+     URL   : https://www.producthunt.com/products/ideogram
+  3. Kilo Desktop
+     Fecha : 2026-11-05T07:11:54-08:00
+     URL   : https://www.producthunt.com/products/kilocode
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Matthew Prince’s security warning has turned X into crypto vs. Cloudflare
-     Fecha : 2026-12-09T13:20:18-05:00
-     URL   : https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare
-  2. The transition to post-quantum cryptography is urgent but confusing
-     Fecha : 2026-12-09T12:34:17-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing
-  3. Google is rolling out its Gemini AI agent for work
-     Fecha : 2026-12-09T09:30:00-05:00
-     URL   : https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis
+  1. The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude
+     Fecha : 2026-12-10T16:59:56-05:00
+     URL   : https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+  2. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
+     Fecha : 2026-12-10T16:28:16-05:00
+     URL   : https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
+  3. Google’s new Gemini transcription models are built right into the app
+     Fecha : 2026-12-10T14:29:32-05:00
+     URL   : https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-09  23:17:53
+  Fin del reporte  ·  2026-12-11  01:22:18
 ═════════════════════════════════════════════════════════════════

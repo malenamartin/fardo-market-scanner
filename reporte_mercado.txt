@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-11  01:22:18               ║
+║                  Generado: 2026-12-12  01:21:12               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. 11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW
-     Fecha : Thu, 10 Dec 2026 20:00:09 +0000
-     URL   : https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/
-  2. Google Lets Gemini In Chrome Apply Saved Skills On Its Own via @sejournal, @MattGSouthern
-     Fecha : Thu, 10 Dec 2026 18:00:19 +0000
-     URL   : https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/
-  3. How Do You Make Value-Based Bidding Work For Lead Gen? via @sejournal, @navahf
-     Fecha : Thu, 10 Dec 2026 17:00:42 +0000
-     URL   : https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/
+  1. Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson
+     Fecha : Fri, 11 Dec 2026 21:08:29 +0000
+     URL   : https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/
+  2. Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026
+     Fecha : Fri, 11 Dec 2026 20:00:51 +0000
+     URL   : https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/
+  3. YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe
+     Fecha : Fri, 11 Dec 2026 18:00:06 +0000
+     URL   : https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Nvidia’s stock gives back its Huang bump entirely
-     Fecha : Fri, 11 Dec 2026 00:55:42 +0000
-     URL   : https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
-  2. It shouldn’t be this easy to launch an online smear campaign
-     Fecha : Thu, 10 Dec 2026 23:08:36 +0000
-     URL   : https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
-  3. StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4
-     Fecha : Thu, 10 Dec 2026 22:56:36 +0000
-     URL   : https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/
+  1. Zoox co-founder’s newest project is a shape-shifting delivery robot
+     Fecha : Sat, 12 Dec 2026 00:11:21 +0000
+     URL   : https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
+  2. SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
+     Fecha : Fri, 11 Dec 2026 20:57:05 +0000
+     URL   : https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+  3. Anthropic co-founder Tom Brown is giving kids a piece of the AI boom
+     Fecha : Fri, 11 Dec 2026 18:35:40 +0000
+     URL   : https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Bond
-     Fecha : 2026-12-08T19:00:50-08:00
-     URL   : https://www.producthunt.com/products/bond-12
-  2. Ideogram 4.6 Dev
-     Fecha : 2026-12-09T09:01:27-08:00
-     URL   : https://www.producthunt.com/products/ideogram
-  3. Kilo Desktop
-     Fecha : 2026-11-05T07:11:54-08:00
-     URL   : https://www.producthunt.com/products/kilocode
+  1. Altertable.ai
+     Fecha : 2026-12-01T05:00:38-08:00
+     URL   : https://www.producthunt.com/products/altertable
+  2. Texthyper
+     Fecha : 2026-12-10T08:45:30-08:00
+     URL   : https://www.producthunt.com/products/texthyper
+  3. Claude Explore
+     Fecha : 2026-12-09T12:23:10-08:00
+     URL   : https://www.producthunt.com/products/claude-explore
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude
-     Fecha : 2026-12-10T16:59:56-05:00
-     URL   : https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
-  2. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
-     Fecha : 2026-12-10T16:28:16-05:00
-     URL   : https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
-  3. Google’s new Gemini transcription models are built right into the app
-     Fecha : 2026-12-10T14:29:32-05:00
-     URL   : https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
+  1. Google’s SynthID Detector is checking for C2PA metadata now
+     Fecha : 2026-12-11T18:13:05-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+  2. OpenAI says GPT-6.3 Astra now natively understands video and audio
+     Fecha : 2026-12-11T14:00:00-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+  3. The minimalist phones are starting to figure it out
+     Fecha : 2026-12-11T10:00:00-05:00
+     URL   : https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-11  01:22:18
+  Fin del reporte  ·  2026-12-12  01:21:12
 ═════════════════════════════════════════════════════════════════

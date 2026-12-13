@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-12  23:55:19               ║
+║                  Generado: 2026-12-13  23:39:14               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -23,28 +23,28 @@
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party
-     Fecha : Sat, 12 Dec 2026 22:10:44 +0000
-     URL   : https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/
-  2. Google may have paused its work with data labeling startup Mercor
-     Fecha : Sat, 12 Dec 2026 20:50:56 +0000
-     URL   : https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
-  3. Done obsessing over Spotify Wrapped? Meet the copycats
-     Fecha : Sat, 12 Dec 2026 20:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/
+  1. In 2027, Apple could launch smart glasses and so many iPhones
+     Fecha : Sun, 13 Dec 2026 21:51:05 +0000
+     URL   : https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/
+  2. The best apps to make new friends right now
+     Fecha : Sun, 13 Dec 2026 20:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/
+  3. Claude users’ biggest request is AI safety
+     Fecha : Sun, 13 Dec 2026 19:33:17 +0000
+     URL   : https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Weaver
-     Fecha : 2026-12-10T17:56:00-08:00
-     URL   : https://www.producthunt.com/products/weaver-5
-  2. GPT-6.3 Astra
-     Fecha : 2026-12-11T13:25:35-08:00
-     URL   : https://www.producthunt.com/products/openai
-  3. Pocket Clear
-     Fecha : 2026-12-08T10:38:47-08:00
-     URL   : https://www.producthunt.com/products/pocket-clear-2
+  1. ArtifactKit
+     Fecha : 2026-12-04T03:51:13-08:00
+     URL   : https://www.producthunt.com/products/artifactkit
+  2. SideGlass
+     Fecha : 2026-11-16T03:07:55-08:00
+     URL   : https://www.producthunt.com/products/sideglass-2
+  3. yPrompt
+     Fecha : 2026-12-07T11:38:17-08:00
+     URL   : https://www.producthunt.com/products/yprompt
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-12  23:55:19
+  Fin del reporte  ·  2026-12-13  23:39:14
 ═════════════════════════════════════════════════════════════════

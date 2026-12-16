@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-16  03:37:35               ║
+║                  Generado: 2026-12-16  18:47:59               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern
-     Fecha : Wed, 16 Dec 2026 01:40:40 +0000
-     URL   : https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/
-  2. Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern
-     Fecha : Tue, 15 Dec 2026 19:14:43 +0000
-     URL   : https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/
-  3. Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern
-     Fecha : Tue, 15 Dec 2026 18:20:04 +0000
-     URL   : https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/
+  1. Integrated Marketing Starts With One Market Story – Most Teams Skip It
+     Fecha : Wed, 16 Dec 2026 18:00:00 +0000
+     URL   : https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/
+  2. Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern
+     Fecha : Wed, 16 Dec 2026 16:53:11 +0000
+     URL   : https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/
+  3. Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches via @sejournal, @MattGSouthern
+     Fecha : Wed, 16 Dec 2026 16:03:28 +0000
+     URL   : https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Three former Sequoia investors raise $335M to make 20 bets on Indian founders
-     Fecha : Wed, 16 Dec 2026 00:30:00 +0000
-     URL   : https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/
-  2. Cash cow? Halter’s smart collars now have it valued at $5.3B
-     Fecha : Wed, 16 Dec 2026 00:28:40 +0000
-     URL   : https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/
-  3. Allstate finally admits massive tech outage was caused by AI-driven cyberattacks
-     Fecha : Tue, 15 Dec 2026 23:48:41 +0000
-     URL   : https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
+  1. Cognition acquires Zellic, its second cyber acquisition in as many months
+     Fecha : Wed, 16 Dec 2026 18:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/
+  2. Google will let schools switch off AI in Search after $1B FTC settlement
+     Fecha : Wed, 16 Dec 2026 17:39:53 +0000
+     URL   : https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
+  3. Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google
+     Fecha : Wed, 16 Dec 2026 17:17:57 +0000
+     URL   : https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Stoic Browser
-     Fecha : 2026-12-14T22:15:00-08:00
-     URL   : https://www.producthunt.com/products/stoic-browser
-  2. Agent Max by Animaker
-     Fecha : 2026-12-11T00:05:38-08:00
-     URL   : https://www.producthunt.com/products/animaker
-  3. Unite MCP
-     Fecha : 2026-12-07T07:09:24-08:00
-     URL   : https://www.producthunt.com/products/unite-mcp
+  1. SparrowCRM
+     Fecha : 2026-12-04T05:04:37-08:00
+     URL   : https://www.producthunt.com/products/sparrowcrm
+  2. Nemotron 3.5 Decision
+     Fecha : 2026-12-15T20:39:03-08:00
+     URL   : https://www.producthunt.com/products/nvidia
+  3. AWS Amplify
+     Fecha : 2026-12-14T20:33:11-08:00
+     URL   : https://www.producthunt.com/products/aws
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Gemini’s computer use is now free on Mac
-     Fecha : 2026-12-15T16:45:14-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
-  2. The New York Times reaches AI licensing deal with Google
-     Fecha : 2026-12-15T16:09:49-05:00
-     URL   : https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
-  3. AI is getting smarter — and better at hiding what it’s up to
-     Fecha : 2026-12-15T14:00:00-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research
+  1. You can talk to Muse on Meta’s AI smart glasses now
+     Fecha : 2026-12-16T13:30:00-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse
+  2. Google scraps plan to force schools to allow AI summaries to use search
+     Fecha : 2026-12-16T13:20:59-05:00
+     URL   : https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
+  3. OpenAI thinks AI agents need to get simpler
+     Fecha : 2026-12-16T11:33:19-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-16  03:37:35
+  Fin del reporte  ·  2026-12-16  18:47:59
 ═════════════════════════════════════════════════════════════════

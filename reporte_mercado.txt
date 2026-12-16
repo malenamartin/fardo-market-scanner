@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-15  04:51:39               ║
+║                  Generado: 2026-12-16  03:37:35               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. AI Assistants Told Shoppers To Wait For A Sale, Lovesac Says via @sejournal, @MattGSouthern
-     Fecha : Tue, 15 Dec 2026 00:24:26 +0000
-     URL   : https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/
-  2. State Of Agentic AEO For 2027: What’s Scaling & What’s Stalling via @sejournal, @hethr_campbell
-     Fecha : Mon, 14 Dec 2026 21:43:42 +0000
-     URL   : https://www.searchenginejournal.com/state-of-agentic-aeo-for-2027-whats-scaling-whats-stalling-recap/600026/
-  3. Google AI Mode Got 2027 Ad Forecasts Mostly Right – The Misses Matter For PPC Budgets via @sejournal, @gregjarboe
-     Fecha : Mon, 14 Dec 2026 20:00:37 +0000
-     URL   : https://www.searchenginejournal.com/google-ai-mode-got-2027-ad-forecasts-mostly-right/601049/
+  1. ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern
+     Fecha : Wed, 16 Dec 2026 01:40:40 +0000
+     URL   : https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/
+  2. Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern
+     Fecha : Tue, 15 Dec 2026 19:14:43 +0000
+     URL   : https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/
+  3. Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern
+     Fecha : Tue, 15 Dec 2026 18:20:04 +0000
+     URL   : https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Oracle said it immediately sold Microsoft’s abandoned GPUs
-     Fecha : Tue, 15 Dec 2026 01:06:42 +0000
-     URL   : https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/
-  2. Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out
-     Fecha : Tue, 15 Dec 2026 00:46:47 +0000
-     URL   : https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
-  3. Kodiak AI makes the leap to commercial driverless trucking on public highways
-     Fecha : Mon, 14 Dec 2026 23:13:28 +0000
-     URL   : https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/
+  1. Three former Sequoia investors raise $335M to make 20 bets on Indian founders
+     Fecha : Wed, 16 Dec 2026 00:30:00 +0000
+     URL   : https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/
+  2. Cash cow? Halter’s smart collars now have it valued at $5.3B
+     Fecha : Wed, 16 Dec 2026 00:28:40 +0000
+     URL   : https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/
+  3. Allstate finally admits massive tech outage was caused by AI-driven cyberattacks
+     Fecha : Tue, 15 Dec 2026 23:48:41 +0000
+     URL   : https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. own.page 2.0
-     Fecha : 2026-12-04T00:28:11-08:00
-     URL   : https://www.producthunt.com/products/own-page
-  2. SocialInbox
-     Fecha : 2026-12-12T10:08:33-08:00
-     URL   : https://www.producthunt.com/products/socialinbox
-  3. CodeRabbit v2 Review Harness
-     Fecha : 2026-12-08T07:29:23-08:00
-     URL   : https://www.producthunt.com/products/coderabbit
+  1. Stoic Browser
+     Fecha : 2026-12-14T22:15:00-08:00
+     URL   : https://www.producthunt.com/products/stoic-browser
+  2. Agent Max by Animaker
+     Fecha : 2026-12-11T00:05:38-08:00
+     URL   : https://www.producthunt.com/products/animaker
+  3. Unite MCP
+     Fecha : 2026-12-07T07:09:24-08:00
+     URL   : https://www.producthunt.com/products/unite-mcp
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. OpenAI claims ChatGPT will use your computer faster than you can with Skydive
-     Fecha : 2026-12-14T14:00:00-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
-  2. Apple’s iOS 27.3 update expands Siri AI
-     Fecha : 2026-12-14T13:32:19-05:00
-     URL   : https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability
-  3. Apple is delaying Siri Recap and Live Rewind
-     Fecha : 2026-12-14T13:16:12-05:00
-     URL   : https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind
+  1. Gemini’s computer use is now free on Mac
+     Fecha : 2026-12-15T16:45:14-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
+  2. The New York Times reaches AI licensing deal with Google
+     Fecha : 2026-12-15T16:09:49-05:00
+     URL   : https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
+  3. AI is getting smarter — and better at hiding what it’s up to
+     Fecha : 2026-12-15T14:00:00-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-15  04:51:39
+  Fin del reporte  ·  2026-12-16  03:37:35
 ═════════════════════════════════════════════════════════════════

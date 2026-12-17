@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-16  18:47:59               ║
+║                  Generado: 2026-12-17  14:58:51               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,41 +10,41 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. Integrated Marketing Starts With One Market Story – Most Teams Skip It
-     Fecha : Wed, 16 Dec 2026 18:00:00 +0000
-     URL   : https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/
-  2. Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern
-     Fecha : Wed, 16 Dec 2026 16:53:11 +0000
-     URL   : https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/
-  3. Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches via @sejournal, @MattGSouthern
-     Fecha : Wed, 16 Dec 2026 16:03:28 +0000
-     URL   : https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/
+  1. What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern
+     Fecha : Thu, 17 Dec 2026 13:00:13 +0000
+     URL   : https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/
+  2. Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern
+     Fecha : Thu, 17 Dec 2026 01:36:10 +0000
+     URL   : https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/
+  3. Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson
+     Fecha : Wed, 16 Dec 2026 23:50:38 +0000
+     URL   : https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Cognition acquires Zellic, its second cyber acquisition in as many months
-     Fecha : Wed, 16 Dec 2026 18:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/
-  2. Google will let schools switch off AI in Search after $1B FTC settlement
-     Fecha : Wed, 16 Dec 2026 17:39:53 +0000
-     URL   : https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
-  3. Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google
-     Fecha : Wed, 16 Dec 2026 17:17:57 +0000
-     URL   : https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/
+  1. Spotify now lets users upload and stream their own audio across devices
+     Fecha : Thu, 17 Dec 2026 14:39:21 +0000
+     URL   : https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/
+  2. Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’
+     Fecha : Thu, 17 Dec 2026 14:30:22 +0000
+     URL   : https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/
+  3. Cybersecurity leaders are not alright
+     Fecha : Thu, 17 Dec 2026 13:45:00 +0000
+     URL   : https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. SparrowCRM
-     Fecha : 2026-12-04T05:04:37-08:00
-     URL   : https://www.producthunt.com/products/sparrowcrm
-  2. Nemotron 3.5 Decision
-     Fecha : 2026-12-15T20:39:03-08:00
-     URL   : https://www.producthunt.com/products/nvidia
-  3. AWS Amplify
-     Fecha : 2026-12-14T20:33:11-08:00
-     URL   : https://www.producthunt.com/products/aws
+  1. LayerPx
+     Fecha : 2026-12-07T07:37:19-08:00
+     URL   : https://www.producthunt.com/products/layer-4
+  2. Keyplar
+     Fecha : 2026-12-13T07:14:41-08:00
+     URL   : https://www.producthunt.com/products/keyplar
+  3. Clueso AI
+     Fecha : 2026-12-16T06:23:43-08:00
+     URL   : https://www.producthunt.com/products/clueso
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-16  18:47:59
+  Fin del reporte  ·  2026-12-17  14:58:51
 ═════════════════════════════════════════════════════════════════

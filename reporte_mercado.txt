@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-17  14:58:51               ║
+║                  Generado: 2026-12-18  14:50:57               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern
-     Fecha : Thu, 17 Dec 2026 13:00:13 +0000
-     URL   : https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/
-  2. Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern
-     Fecha : Thu, 17 Dec 2026 01:36:10 +0000
-     URL   : https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/
-  3. Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson
-     Fecha : Wed, 16 Dec 2026 23:50:38 +0000
-     URL   : https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/
+  1. Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company via @sejournal, @MattGSouthern
+     Fecha : Fri, 18 Dec 2026 14:01:14 +0000
+     URL   : https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/
+  2. Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern
+     Fecha : Fri, 18 Dec 2026 13:07:30 +0000
+     URL   : https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/
+  3. How Many Conversions Sell A Car – The PPC Measurement Question To Ask via @sejournal, @gregjarboe
+     Fecha : Fri, 18 Dec 2026 13:00:27 +0000
+     URL   : https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Spotify now lets users upload and stream their own audio across devices
-     Fecha : Thu, 17 Dec 2026 14:39:21 +0000
-     URL   : https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/
-  2. Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’
-     Fecha : Thu, 17 Dec 2026 14:30:22 +0000
-     URL   : https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/
-  3. Cybersecurity leaders are not alright
-     Fecha : Thu, 17 Dec 2026 13:45:00 +0000
-     URL   : https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/
+  1. Thinking Machines launches its real-time AI model in limited preview
+     Fecha : Fri, 18 Dec 2026 01:32:25 +0000
+     URL   : https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+  2. India’s deep tech ambitions collide with its VCs’ risk appetite
+     Fecha : Fri, 18 Dec 2026 01:02:00 +0000
+     URL   : https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
+  3. Tesla Cybercab crash in Texas comes amid robotaxi expansion
+     Fecha : Thu, 17 Dec 2026 22:55:45 +0000
+     URL   : https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. LayerPx
-     Fecha : 2026-12-07T07:37:19-08:00
-     URL   : https://www.producthunt.com/products/layer-4
-  2. Keyplar
-     Fecha : 2026-12-13T07:14:41-08:00
-     URL   : https://www.producthunt.com/products/keyplar
-  3. Clueso AI
-     Fecha : 2026-12-16T06:23:43-08:00
-     URL   : https://www.producthunt.com/products/clueso
+  1. Habit Spatial
+     Fecha : 2026-12-16T14:02:53-08:00
+     URL   : https://www.producthunt.com/products/rtrvr-ai
+  2. KADS
+     Fecha : 2026-12-14T18:32:07-08:00
+     URL   : https://www.producthunt.com/products/kads
+  3. Inflow AI
+     Fecha : 2026-12-17T05:48:13-08:00
+     URL   : https://www.producthunt.com/products/meridian-16
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. You can talk to Muse on Meta’s AI smart glasses now
-     Fecha : 2026-12-16T13:30:00-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse
-  2. Google scraps plan to force schools to allow AI summaries to use search
-     Fecha : 2026-12-16T13:20:59-05:00
-     URL   : https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
-  3. OpenAI thinks AI agents need to get simpler
-     Fecha : 2026-12-16T11:33:19-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview
+  1. Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’
+     Fecha : 2026-12-18T08:00:03-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
+  2. Meta’s massive AI data center is putting Congress’ new permitting law to the test
+     Fecha : 2026-12-17T21:01:55-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law
+  3. Congress found a guy they’re madder at than Jensen Huang
+     Fecha : 2026-12-17T16:56:23-05:00
+     URL   : https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-17  14:58:51
+  Fin del reporte  ·  2026-12-18  14:50:57
 ═════════════════════════════════════════════════════════════════

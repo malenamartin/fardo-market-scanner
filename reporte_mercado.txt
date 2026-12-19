@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-18  14:50:57               ║
+║                  Generado: 2026-12-19  13:58:53               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company via @sejournal, @MattGSouthern
-     Fecha : Fri, 18 Dec 2026 14:01:14 +0000
-     URL   : https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/
-  2. Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern
-     Fecha : Fri, 18 Dec 2026 13:07:30 +0000
-     URL   : https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/
-  3. How Many Conversions Sell A Car – The PPC Measurement Question To Ask via @sejournal, @gregjarboe
-     Fecha : Fri, 18 Dec 2026 13:00:27 +0000
-     URL   : https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/
+  1. 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern
+     Fecha : Sat, 19 Dec 2026 13:00:00 +0000
+     URL   : https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/
+  2. US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet
+     Fecha : Fri, 18 Dec 2026 18:00:47 +0000
+     URL   : https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/
+  3. 3 AI Visibility Reports Measure 3 Different Things – None Show What Users Asked via @sejournal, @TaylorDanRW
+     Fecha : Fri, 18 Dec 2026 15:00:08 +0000
+     URL   : https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Thinking Machines launches its real-time AI model in limited preview
-     Fecha : Fri, 18 Dec 2026 01:32:25 +0000
-     URL   : https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
-  2. India’s deep tech ambitions collide with its VCs’ risk appetite
-     Fecha : Fri, 18 Dec 2026 01:02:00 +0000
-     URL   : https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
-  3. Tesla Cybercab crash in Texas comes amid robotaxi expansion
-     Fecha : Thu, 17 Dec 2026 22:55:45 +0000
-     URL   : https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
+  1. Cybersecurity leaders are not alright
+     Fecha : Sat, 19 Dec 2026 02:45:00 +0000
+     URL   : https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
+  2. What Colossal didn’t say about its dire wolves
+     Fecha : Sat, 19 Dec 2026 01:10:18 +0000
+     URL   : https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/
+  3. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
+     Fecha : Fri, 18 Dec 2026 23:43:27 +0000
+     URL   : https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Habit Spatial
-     Fecha : 2026-12-16T14:02:53-08:00
-     URL   : https://www.producthunt.com/products/rtrvr-ai
-  2. KADS
-     Fecha : 2026-12-14T18:32:07-08:00
-     URL   : https://www.producthunt.com/products/kads
-  3. Inflow AI
-     Fecha : 2026-12-17T05:48:13-08:00
-     URL   : https://www.producthunt.com/products/meridian-16
+  1. Once UI 3.x
+     Fecha : 2026-12-07T14:52:51-08:00
+     URL   : https://www.producthunt.com/products/once-ui-for-figma
+  2. Agentrail
+     Fecha : 2026-12-16T06:07:16-08:00
+     URL   : https://www.producthunt.com/products/agentrail-2
+  3. Botato
+     Fecha : 2026-11-03T22:57:55-08:00
+     URL   : https://www.producthunt.com/products/botato-2
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’
-     Fecha : 2026-12-18T08:00:03-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
-  2. Meta’s massive AI data center is putting Congress’ new permitting law to the test
-     Fecha : 2026-12-17T21:01:55-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law
-  3. Congress found a guy they’re madder at than Jensen Huang
-     Fecha : 2026-12-17T16:56:23-05:00
-     URL   : https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
+  1. Our favorite Installer things of 2026
+     Fecha : 2026-12-19T08:00:00-05:00
+     URL   : https://www.theverge.com/tech/1059462/best-things-installer-2026
+  2. ChatGPT’s Skydive voice control is now on Windows
+     Fecha : 2026-12-18T18:04:08-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+  3. FTC and DOJ say that reverse acquihires need to go through antitrust review
+     Fecha : 2026-12-18T17:37:33-05:00
+     URL   : https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-18  14:50:57
+  Fin del reporte  ·  2026-12-19  13:58:53
 ═════════════════════════════════════════════════════════════════

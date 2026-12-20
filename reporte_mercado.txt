@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-19  13:58:53               ║
+║                  Generado: 2026-12-20  14:16:55               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern
+  1. Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern
+     Fecha : Sun, 20 Dec 2026 13:04:43 +0000
+     URL   : https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/
+  2. 2 Core Updates, A Rank Check Wall & GA4’s AI Report – SEO Pulse via @sejournal, @MattGSouthern
      Fecha : Sat, 19 Dec 2026 13:00:00 +0000
      URL   : https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/
-  2. US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet
+  3. US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet
      Fecha : Fri, 18 Dec 2026 18:00:47 +0000
      URL   : https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/
-  3. 3 AI Visibility Reports Measure 3 Different Things – None Show What Users Asked via @sejournal, @TaylorDanRW
-     Fecha : Fri, 18 Dec 2026 15:00:08 +0000
-     URL   : https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Cybersecurity leaders are not alright
-     Fecha : Sat, 19 Dec 2026 02:45:00 +0000
-     URL   : https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
-  2. What Colossal didn’t say about its dire wolves
-     Fecha : Sat, 19 Dec 2026 01:10:18 +0000
-     URL   : https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/
-  3. a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
-     Fecha : Fri, 18 Dec 2026 23:43:27 +0000
-     URL   : https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+  1. Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban
+     Fecha : Sat, 19 Dec 2026 21:26:42 +0000
+     URL   : https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/
+  2. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
+     Fecha : Sat, 19 Dec 2026 20:43:28 +0000
+     URL   : https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+  3. Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+     Fecha : Sat, 19 Dec 2026 20:05:57 +0000
+     URL   : https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Once UI 3.x
-     Fecha : 2026-12-07T14:52:51-08:00
-     URL   : https://www.producthunt.com/products/once-ui-for-figma
-  2. Agentrail
-     Fecha : 2026-12-16T06:07:16-08:00
-     URL   : https://www.producthunt.com/products/agentrail-2
-  3. Botato
-     Fecha : 2026-11-03T22:57:55-08:00
-     URL   : https://www.producthunt.com/products/botato-2
+  1. ZizkaDB
+     Fecha : 2026-12-07T06:09:32-08:00
+     URL   : https://www.producthunt.com/products/zizka-ai
+  2. Fish Audio Realtime1-Mini
+     Fecha : 2026-12-14T09:04:11-08:00
+     URL   : https://www.producthunt.com/products/fish-speech
+  3. Aureum
+     Fecha : 2026-12-18T07:05:40-08:00
+     URL   : https://www.producthunt.com/products/aureum-3
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Our favorite Installer things of 2026
-     Fecha : 2026-12-19T08:00:00-05:00
-     URL   : https://www.theverge.com/tech/1059462/best-things-installer-2026
-  2. ChatGPT’s Skydive voice control is now on Windows
-     Fecha : 2026-12-18T18:04:08-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
-  3. FTC and DOJ say that reverse acquihires need to go through antitrust review
-     Fecha : 2026-12-18T17:37:33-05:00
-     URL   : https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
+  1. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+     Fecha : 2026-12-20T06:59:15-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+  2. The year AI got better, and the backlash got worse
+     Fecha : 2026-12-19T10:00:00-05:00
+     URL   : https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+  3. Of course AI can’t make GTA VI
+     Fecha : 2026-12-19T09:00:00-05:00
+     URL   : https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-19  13:58:53
+  Fin del reporte  ·  2026-12-20  14:16:55
 ═════════════════════════════════════════════════════════════════

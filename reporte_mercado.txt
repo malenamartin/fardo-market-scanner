@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-22  15:43:24               ║
+║                  Generado: 2026-12-23  15:39:34               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing
-     Fecha : Tue, 22 Dec 2026 15:00:57 +0000
-     URL   : https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/
-  2. AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh
-     Fecha : Tue, 22 Dec 2026 13:00:32 +0000
-     URL   : https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/
-  3. Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern
-     Fecha : Mon, 21 Dec 2026 23:26:35 +0000
-     URL   : https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/
+  1. 2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell
+     Fecha : Wed, 23 Dec 2026 15:04:45 +0000
+     URL   : https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/
+  2. Stop Chasing Prompt Volume And Start Understanding Customer Problems via @sejournal, @billhunt
+     Fecha : Wed, 23 Dec 2026 15:00:39 +0000
+     URL   : https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/
+  3. Google To Require Permission For AI Agents In Display & Video 360 via @sejournal, @MattGSouthern
+     Fecha : Wed, 23 Dec 2026 13:04:55 +0000
+     URL   : https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Are we in the middle of the next crypto war?
-     Fecha : Tue, 22 Dec 2026 15:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
-  2. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed
-     Fecha : Tue, 22 Dec 2026 13:33:18 +0000
-     URL   : https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
-  3. Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it
-     Fecha : Mon, 21 Dec 2026 21:55:48 +0000
-     URL   : https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
+  1. Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side
+     Fecha : Wed, 23 Dec 2026 14:24:32 +0000
+     URL   : https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/
+  2. Friend’s AI pendant now does errands — for a whopping $999 a month
+     Fecha : Tue, 22 Dec 2026 21:13:30 +0000
+     URL   : https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+  3. AI agents are asking questions about their consciousness
+     Fecha : Tue, 22 Dec 2026 20:43:51 +0000
+     URL   : https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Recupra
-     Fecha : 2026-12-15T03:32:17-08:00
-     URL   : https://www.producthunt.com/products/recupra
-  2. GPT-Ada
-     Fecha : 2026-12-21T06:55:25-08:00
-     URL   : https://www.producthunt.com/products/gpt-ada
-  3. Claude Opus 5.6
-     Fecha : 2026-12-21T12:08:49-08:00
-     URL   : https://www.producthunt.com/products/claude
+  1. Playyy
+     Fecha : 2026-12-21T23:01:36-08:00
+     URL   : https://www.producthunt.com/products/playyy
+  2. Tabfall
+     Fecha : 2026-12-14T13:11:41-08:00
+     URL   : https://www.producthunt.com/products/tabfall
+  3. Starship Tracker
+     Fecha : 2026-12-22T03:56:36-08:00
+     URL   : https://www.producthunt.com/products/starship-tracker
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Google admits AI search is making ‘far fewer people’ visit websites
-     Fecha : 2026-12-22T08:27:18-05:00
-     URL   : https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
-  2. Meta Muses can now talk to each other
-     Fecha : 2026-12-22T05:41:22-05:00
-     URL   : https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
-  3. Nvidia scandal propels Congress to crack down on chip exports
-     Fecha : 2026-12-21T18:05:26-05:00
-     URL   : https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+  1. Claude is refusing to do a ton of math now
+     Fecha : 2026-12-23T10:13:22-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
+  2. Friend’s AI pendant is now $999 per month
+     Fecha : 2026-12-23T09:03:21-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999
+  3. Meta is glasslighting me on smart glasses privacy
+     Fecha : 2026-12-23T07:30:00-05:00
+     URL   : https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-22  15:43:24
+  Fin del reporte  ·  2026-12-23  15:39:34
 ═════════════════════════════════════════════════════════════════

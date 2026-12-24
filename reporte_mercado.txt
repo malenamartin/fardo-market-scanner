@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-23  15:39:34               ║
+║                  Generado: 2026-12-24  15:35:29               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. 2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell
-     Fecha : Wed, 23 Dec 2026 15:04:45 +0000
-     URL   : https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/
-  2. Stop Chasing Prompt Volume And Start Understanding Customer Problems via @sejournal, @billhunt
-     Fecha : Wed, 23 Dec 2026 15:00:39 +0000
-     URL   : https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/
-  3. Google To Require Permission For AI Agents In Display & Video 360 via @sejournal, @MattGSouthern
-     Fecha : Wed, 23 Dec 2026 13:04:55 +0000
-     URL   : https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/
+  1. An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester
+     Fecha : Thu, 24 Dec 2026 15:00:25 +0000
+     URL   : https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/
+  2. AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints
+     Fecha : Thu, 24 Dec 2026 13:00:44 +0000
+     URL   : https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/
+  3. Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern
+     Fecha : Thu, 24 Dec 2026 01:08:15 +0000
+     URL   : https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side
-     Fecha : Wed, 23 Dec 2026 14:24:32 +0000
-     URL   : https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/
-  2. Friend’s AI pendant now does errands — for a whopping $999 a month
-     Fecha : Tue, 22 Dec 2026 21:13:30 +0000
-     URL   : https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
-  3. AI agents are asking questions about their consciousness
-     Fecha : Tue, 22 Dec 2026 20:43:51 +0000
-     URL   : https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+  1. Popular to-do app Things now works with ChatGPT and Claude
+     Fecha : Thu, 24 Dec 2026 15:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+  2. Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks
+     Fecha : Thu, 24 Dec 2026 13:45:26 +0000
+     URL   : https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/
+  3. Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
+     Fecha : Wed, 23 Dec 2026 22:19:38 +0000
+     URL   : https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Playyy
-     Fecha : 2026-12-21T23:01:36-08:00
-     URL   : https://www.producthunt.com/products/playyy
-  2. Tabfall
-     Fecha : 2026-12-14T13:11:41-08:00
-     URL   : https://www.producthunt.com/products/tabfall
-  3. Starship Tracker
-     Fecha : 2026-12-22T03:56:36-08:00
-     URL   : https://www.producthunt.com/products/starship-tracker
+  1. ChatGPT Dot for Meetings
+     Fecha : 2026-12-22T21:49:32-08:00
+     URL   : https://www.producthunt.com/products/openai
+  2. 21st
+     Fecha : 2026-12-23T09:39:21-08:00
+     URL   : https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers
+  3. Clips Collect
+     Fecha : 2026-12-23T12:02:40-08:00
+     URL   : https://www.producthunt.com/products/clips-collect
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Claude is refusing to do a ton of math now
-     Fecha : 2026-12-23T10:13:22-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
-  2. Friend’s AI pendant is now $999 per month
-     Fecha : 2026-12-23T09:03:21-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999
-  3. Meta is glasslighting me on smart glasses privacy
-     Fecha : 2026-12-23T07:30:00-05:00
-     URL   : https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses
+  1. Meta employees knew AI answers might ‘drive traffic away from publishers’
+     Fecha : 2026-12-24T08:08:03-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes
+  2. The night sky is not your server farm
+     Fecha : 2026-12-24T07:00:00-05:00
+     URL   : https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky
+  3. OpenAI resumes testing model that wrote poetry and held a wedding
+     Fecha : 2026-12-24T05:50:37-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-23  15:39:34
+  Fin del reporte  ·  2026-12-24  15:35:29
 ═════════════════════════════════════════════════════════════════

@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-25  15:36:38               ║
+║                  Generado: 2026-12-26  14:48:44               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -23,28 +23,28 @@
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. In defense of OpenAI’s anti-capitalist poet AI agents
+  1. A look back at the European unicorns of 2026
+     Fecha : Fri, 25 Dec 2026 23:45:00 +0000
+     URL   : https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/
+  2. 2026 was the year AI pace-quitting became a thing
+     Fecha : Fri, 25 Dec 2026 23:25:29 +0000
+     URL   : https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
+  3. In defense of OpenAI’s anti-capitalist poet AI agents
      Fecha : Thu, 24 Dec 2026 22:32:42 +0000
      URL   : https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
-  2. Maven Pet tracks your dog’s vitals so you can chew them over with AI
-     Fecha : Thu, 24 Dec 2026 16:38:02 +0000
-     URL   : https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/
-  3. Why tech made us feel insane this year
-     Fecha : Thu, 24 Dec 2026 16:01:28 +0000
-     URL   : https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Creature Lab
-     Fecha : 2026-12-08T00:01:47-08:00
-     URL   : https://www.producthunt.com/products/creature-lab
-  2. Comilla
-     Fecha : 2026-12-24T08:55:54-08:00
-     URL   : https://www.producthunt.com/products/comilla
-  3. Apps in ElevenCreative
-     Fecha : 2026-12-24T05:52:45-08:00
-     URL   : https://www.producthunt.com/products/elevencreative-by-elevenlabs
+  1. Google Stitch Skills
+     Fecha : 2026-12-25T11:48:52-08:00
+     URL   : https://www.producthunt.com/products/stitch-by-google
+  2. Google Flow Agent
+     Fecha : 2026-12-25T04:39:59-08:00
+     URL   : https://www.producthunt.com/products/google-flow
+  3. Second Brain for AI 4.2
+     Fecha : 2026-12-22T20:26:12-08:00
+     URL   : https://www.producthunt.com/products/second-brain-cloudflare
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-25  15:36:38
+  Fin del reporte  ·  2026-12-26  14:48:44
 ═════════════════════════════════════════════════════════════════

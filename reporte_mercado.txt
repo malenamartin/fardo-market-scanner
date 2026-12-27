@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-26  14:48:44               ║
+║                  Generado: 2026-12-27  15:14:07               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -23,28 +23,28 @@
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. A look back at the European unicorns of 2026
-     Fecha : Fri, 25 Dec 2026 23:45:00 +0000
-     URL   : https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/
-  2. 2026 was the year AI pace-quitting became a thing
-     Fecha : Fri, 25 Dec 2026 23:25:29 +0000
-     URL   : https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
-  3. In defense of OpenAI’s anti-capitalist poet AI agents
-     Fecha : Thu, 24 Dec 2026 22:32:42 +0000
-     URL   : https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+  1. The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield
+     Fecha : Sun, 27 Dec 2026 15:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/
+  2. North Korean crypto hacks are reportedly powered by AI and social engineering
+     Fecha : Sat, 26 Dec 2026 21:30:32 +0000
+     URL   : https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+  3. It’s a tough time for influencers
+     Fecha : Sat, 26 Dec 2026 20:56:38 +0000
+     URL   : https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Google Stitch Skills
-     Fecha : 2026-12-25T11:48:52-08:00
-     URL   : https://www.producthunt.com/products/stitch-by-google
-  2. Google Flow Agent
-     Fecha : 2026-12-25T04:39:59-08:00
-     URL   : https://www.producthunt.com/products/google-flow
-  3. Second Brain for AI 4.2
-     Fecha : 2026-12-22T20:26:12-08:00
-     URL   : https://www.producthunt.com/products/second-brain-cloudflare
+  1. whatthefuck.in
+     Fecha : 2026-12-26T08:46:28-08:00
+     URL   : https://www.producthunt.com/products/whatthefuck-in
+  2. Tower of HN
+     Fecha : 2026-12-26T21:57:05-08:00
+     URL   : https://www.producthunt.com/products/tower-of-hn
+  3. Reverse API Engineer
+     Fecha : 2026-12-26T00:41:59-08:00
+     URL   : https://www.producthunt.com/products/reverse-api-engineer
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-26  14:48:44
+  Fin del reporte  ·  2026-12-27  15:14:07
 ═════════════════════════════════════════════════════════════════

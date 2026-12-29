@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-28  18:50:57               ║
+║                  Generado: 2026-12-29  16:22:15               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster
+  1. AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead via @sejournal, @theshelleywalsh
+     Fecha : Tue, 29 Dec 2026 13:00:15 +0000
+     URL   : https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/
+  2. WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster
+     Fecha : Tue, 29 Dec 2026 11:30:16 +0000
+     URL   : https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/
+  3. Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster
      Fecha : Mon, 28 Dec 2026 18:00:16 +0000
      URL   : https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/
-  2. Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson
-     Fecha : Mon, 28 Dec 2026 15:00:13 +0000
-     URL   : https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/
-  3. I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe
-     Fecha : Mon, 28 Dec 2026 13:00:34 +0000
-     URL   : https://www.searchenginejournal.com/i-fact-checked-6-think-with-google-articles/602296/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield
-     Fecha : Mon, 28 Dec 2026 16:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/
-  2. The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield
-     Fecha : Mon, 28 Dec 2026 15:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/
-  3. Energy storage had a big 2026. Its future looks even brighter.
-     Fecha : Mon, 28 Dec 2026 14:04:00 +0000
-     URL   : https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/
+  1. Why nuclear startups are supersizing their small modular reactors
+     Fecha : Tue, 29 Dec 2026 16:17:00 +0000
+     URL   : https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/
+  2. Nvidia’s biggest startup bets since 2023, from AI labs to robots
+     Fecha : Tue, 29 Dec 2026 16:05:00 +0000
+     URL   : https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+  3. The 18 top logistics and industrial startups from Disrupt Startup Battlefield
+     Fecha : Tue, 29 Dec 2026 16:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. visiongrep
-     Fecha : 2026-12-27T04:51:26-08:00
-     URL   : https://www.producthunt.com/products/visiongrep
-  2. AIWriteBook
-     Fecha : 2026-09-23T02:11:32-07:00
-     URL   : https://www.producthunt.com/products/aiwritebook
-  3. Grind
-     Fecha : 2026-12-27T14:42:07-08:00
-     URL   : https://www.producthunt.com/products/grind-4
+  1. Rimlet
+     Fecha : 2026-12-28T12:40:31-08:00
+     URL   : https://www.producthunt.com/products/rimlet
+  2. Mito Upload Your Existing Labs
+     Fecha : 2026-12-17T16:33:55-08:00
+     URL   : https://www.producthunt.com/products/mito-health
+  3. Wee Woo
+     Fecha : 2026-12-25T10:08:47-08:00
+     URL   : https://www.producthunt.com/products/wee-woo
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Trump refuses to sign tougher AI export control bill — but will let it become law
-     Fecha : 2026-12-28T10:13:10-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
-  2. I’m ready to hand my inbox over to AI
-     Fecha : 2026-12-28T08:00:00-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents
-  3. The year AI broke our faith in the written world
-     Fecha : 2026-12-28T07:30:00-05:00
-     URL   : https://www.theverge.com/tech/1062023/pangram-ai-writing-2026
+  1. PlayStation has been training AI on your personal data for months
+     Fecha : 2026-12-29T08:57:14-05:00
+     URL   : https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
+  2. Claude’s office suite is a logical step toward workplace slopification
+     Fecha : 2026-12-29T08:00:00-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
+  3. A guide to Congress’ big plans for Big Tech
+     Fecha : 2026-12-29T08:00:00-05:00
+     URL   : https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-28  18:50:57
+  Fin del reporte  ·  2026-12-29  16:22:15
 ═════════════════════════════════════════════════════════════════

@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-29  16:22:15               ║
+║                  Generado: 2026-12-30  16:11:50               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead via @sejournal, @theshelleywalsh
-     Fecha : Tue, 29 Dec 2026 13:00:15 +0000
-     URL   : https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/
-  2. WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster
-     Fecha : Tue, 29 Dec 2026 11:30:16 +0000
-     URL   : https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/
-  3. Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster
-     Fecha : Mon, 28 Dec 2026 18:00:16 +0000
-     URL   : https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/
+  1. WordPress Vs. Squarespace: 7 Key Differences Compared via @sejournal, @martinibuster
+     Fecha : Wed, 30 Dec 2026 15:00:19 +0000
+     URL   : https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/
+  2. Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence via @sejournal, @gregjarboe
+     Fecha : Wed, 30 Dec 2026 13:00:13 +0000
+     URL   : https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/
+  3. Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster
+     Fecha : Tue, 29 Dec 2026 21:25:48 +0000
+     URL   : https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Why nuclear startups are supersizing their small modular reactors
-     Fecha : Tue, 29 Dec 2026 16:17:00 +0000
-     URL   : https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/
-  2. Nvidia’s biggest startup bets since 2023, from AI labs to robots
-     Fecha : Tue, 29 Dec 2026 16:05:00 +0000
-     URL   : https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
-  3. The 18 top logistics and industrial startups from Disrupt Startup Battlefield
-     Fecha : Tue, 29 Dec 2026 16:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/
+  1. Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare
+     Fecha : Wed, 30 Dec 2026 15:43:18 +0000
+     URL   : https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/
+  2. How to get the AI pop-ups in your Google Docs to go away
+     Fecha : Wed, 30 Dec 2026 15:27:00 +0000
+     URL   : https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
+  3. The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield
+     Fecha : Wed, 30 Dec 2026 15:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Rimlet
-     Fecha : 2026-12-28T12:40:31-08:00
-     URL   : https://www.producthunt.com/products/rimlet
-  2. Mito Upload Your Existing Labs
-     Fecha : 2026-12-17T16:33:55-08:00
-     URL   : https://www.producthunt.com/products/mito-health
-  3. Wee Woo
-     Fecha : 2026-12-25T10:08:47-08:00
-     URL   : https://www.producthunt.com/products/wee-woo
+  1. Magic Middle Click
+     Fecha : 2026-12-27T08:19:08-08:00
+     URL   : https://www.producthunt.com/products/magic-middle-click
+  2. Dingbat
+     Fecha : 2026-12-07T10:50:17-08:00
+     URL   : https://www.producthunt.com/products/dingbat
+  3. Fumadocs Factory
+     Fecha : 2026-12-23T04:59:34-08:00
+     URL   : https://www.producthunt.com/products/fumadocs
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. PlayStation has been training AI on your personal data for months
-     Fecha : 2026-12-29T08:57:14-05:00
-     URL   : https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
-  2. Claude’s office suite is a logical step toward workplace slopification
-     Fecha : 2026-12-29T08:00:00-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
-  3. A guide to Congress’ big plans for Big Tech
-     Fecha : 2026-12-29T08:00:00-05:00
-     URL   : https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
+  1. Google’s Gemini AI code breach is being investigated by the FBI
+     Fecha : 2026-12-30T09:28:47-05:00
+     URL   : https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+  2. Nvidia funded an explosion of AI companies — now it might leave them hanging
+     Fecha : 2026-12-30T08:00:00-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
+  3. The year AI hacked it all
+     Fecha : 2026-12-30T07:00:00-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-29  16:22:15
+  Fin del reporte  ·  2026-12-30  16:11:50
 ═════════════════════════════════════════════════════════════════

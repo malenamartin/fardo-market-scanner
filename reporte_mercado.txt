@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-30  16:11:50               ║
+║                  Generado: 2026-12-31  16:13:23               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. WordPress Vs. Squarespace: 7 Key Differences Compared via @sejournal, @martinibuster
-     Fecha : Wed, 30 Dec 2026 15:00:19 +0000
-     URL   : https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/
-  2. Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence via @sejournal, @gregjarboe
-     Fecha : Wed, 30 Dec 2026 13:00:13 +0000
-     URL   : https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/
-  3. Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster
-     Fecha : Tue, 29 Dec 2026 21:25:48 +0000
-     URL   : https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/
+  1. Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson
+     Fecha : Thu, 31 Dec 2026 15:00:01 +0000
+     URL   : https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/
+  2. 21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor via @sejournal, @theshelleywalsh
+     Fecha : Thu, 31 Dec 2026 13:00:57 +0000
+     URL   : https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/
+  3. Google Explains Two Factors That Can Help Boost SEO via @sejournal, @martinibuster
+     Fecha : Wed, 30 Dec 2026 21:09:25 +0000
+     URL   : https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare
-     Fecha : Wed, 30 Dec 2026 15:43:18 +0000
-     URL   : https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/
-  2. How to get the AI pop-ups in your Google Docs to go away
-     Fecha : Wed, 30 Dec 2026 15:27:00 +0000
-     URL   : https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
-  3. The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield
-     Fecha : Wed, 30 Dec 2026 15:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/
+  1. The next wave of fusion power startups promise to do it cheaper and faster
+     Fecha : Thu, 31 Dec 2026 16:10:00 +0000
+     URL   : https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/
+  2. Nearly 190 new unicorns were minted in 2026 — here they are
+     Fecha : Thu, 31 Dec 2026 16:00:00 +0000
+     URL   : https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/
+  3. Is Kalshi stacked against the little guy?
+     Fecha : Wed, 30 Dec 2026 18:49:46 +0000
+     URL   : https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Magic Middle Click
-     Fecha : 2026-12-27T08:19:08-08:00
-     URL   : https://www.producthunt.com/products/magic-middle-click
-  2. Dingbat
-     Fecha : 2026-12-07T10:50:17-08:00
-     URL   : https://www.producthunt.com/products/dingbat
-  3. Fumadocs Factory
-     Fecha : 2026-12-23T04:59:34-08:00
-     URL   : https://www.producthunt.com/products/fumadocs
+  1. Firecrawl People Search
+     Fecha : 2026-12-29T10:03:33-08:00
+     URL   : https://www.producthunt.com/products/extract-by-firecrawl
+  2. Notion Custom Blocks
+     Fecha : 2026-12-26T07:50:13-08:00
+     URL   : https://www.producthunt.com/products/notion
+  3. 0security
+     Fecha : 2026-12-30T09:01:50-08:00
+     URL   : https://www.producthunt.com/products/0security
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Google’s Gemini AI code breach is being investigated by the FBI
+  1. 2026’s biggest power play
+     Fecha : 2026-12-31T07:00:00-05:00
+     URL   : https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+  2. Google’s Gemini AI code breach is being investigated by the FBI
      Fecha : 2026-12-30T09:28:47-05:00
      URL   : https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
-  2. Nvidia funded an explosion of AI companies — now it might leave them hanging
+  3. Nvidia funded an explosion of AI companies — now it might leave them hanging
      Fecha : 2026-12-30T08:00:00-05:00
      URL   : https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
-  3. The year AI hacked it all
-     Fecha : 2026-12-30T07:00:00-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-30  16:11:50
+  Fin del reporte  ·  2026-12-31  16:13:23
 ═════════════════════════════════════════════════════════════════

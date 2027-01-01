@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2026-12-31  16:13:23               ║
+║                  Generado: 2027-01-01  16:30:44               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -10,54 +10,54 @@
   [Search Engine Journal]
   https://www.searchenginejournal.com/feed/
   ·····························································
-  1. Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson
+  1. 5 SEO Highlights & 5 Lowlights To Remember From 2026 via @sejournal, @MattGSouthern
+     Fecha : Fri, 01 Jan 2027 13:00:24 +0000
+     URL   : https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/
+  2. Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson
      Fecha : Thu, 31 Dec 2026 15:00:01 +0000
      URL   : https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/
-  2. 21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor via @sejournal, @theshelleywalsh
+  3. 21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor via @sejournal, @theshelleywalsh
      Fecha : Thu, 31 Dec 2026 13:00:57 +0000
      URL   : https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/
-  3. Google Explains Two Factors That Can Help Boost SEO via @sejournal, @martinibuster
-     Fecha : Wed, 30 Dec 2026 21:09:25 +0000
-     URL   : https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/
 
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. The next wave of fusion power startups promise to do it cheaper and faster
-     Fecha : Thu, 31 Dec 2026 16:10:00 +0000
-     URL   : https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/
-  2. Nearly 190 new unicorns were minted in 2026 — here they are
-     Fecha : Thu, 31 Dec 2026 16:00:00 +0000
-     URL   : https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/
-  3. Is Kalshi stacked against the little guy?
-     Fecha : Wed, 30 Dec 2026 18:49:46 +0000
-     URL   : https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
+  1. The government squeezes in one more startup stake before 2027
+     Fecha : Fri, 01 Jan 2027 00:27:13 +0000
+     URL   : https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/
+  2. AI is coming up with math that even experts find strange
+     Fecha : Thu, 31 Dec 2026 19:27:58 +0000
+     URL   : https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+  3. The AI graveyard: a running list of projects and startups that didn’t make it
+     Fecha : Thu, 31 Dec 2026 18:30:00 +0000
+     URL   : https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Firecrawl People Search
-     Fecha : 2026-12-29T10:03:33-08:00
-     URL   : https://www.producthunt.com/products/extract-by-firecrawl
-  2. Notion Custom Blocks
-     Fecha : 2026-12-26T07:50:13-08:00
-     URL   : https://www.producthunt.com/products/notion
-  3. 0security
-     Fecha : 2026-12-30T09:01:50-08:00
-     URL   : https://www.producthunt.com/products/0security
+  1. Skope
+     Fecha : 2026-12-31T00:56:40-08:00
+     URL   : https://www.producthunt.com/products/skope-4
+  2. Omi TeamUp
+     Fecha : 2026-12-31T06:42:42-08:00
+     URL   : https://www.producthunt.com/products/omi-teamup
+  3. Graphify
+     Fecha : 2026-12-31T08:40:49-08:00
+     URL   : https://www.producthunt.com/products/graphify-4
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. 2026’s biggest power play
+  1. Meet the new tech laws of 2027
+     Fecha : 2027-01-01T08:00:00-05:00
+     URL   : https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+  2. 2026’s biggest power play
      Fecha : 2026-12-31T07:00:00-05:00
      URL   : https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
-  2. Google’s Gemini AI code breach is being investigated by the FBI
+  3. Google’s Gemini AI code breach is being investigated by the FBI
      Fecha : 2026-12-30T09:28:47-05:00
      URL   : https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
-  3. Nvidia funded an explosion of AI companies — now it might leave them hanging
-     Fecha : 2026-12-30T08:00:00-05:00
-     URL   : https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2026-12-31  16:13:23
+  Fin del reporte  ·  2027-01-01  16:30:44
 ═════════════════════════════════════════════════════════════════

@@ -1,6 +1,6 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║               REPORTE DE MERCADO – MARKET SCANNER             ║
-║                  Generado: 2027-01-01  16:30:44               ║
+║                  Generado: 2027-01-02  15:14:22               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ═════════════════════════════════════════════════════════════════
@@ -23,41 +23,41 @@
   [TechCrunch]
   https://techcrunch.com/feed/
   ·····························································
-  1. The government squeezes in one more startup stake before 2027
+  1. How to regain control of your feed if you’re sticking with social media
+     Fecha : Fri, 01 Jan 2027 18:00:00 +0000
+     URL   : https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
+  2. SPACs are back, and robot makers are lining up to use them
+     Fecha : Fri, 01 Jan 2027 17:00:00 +0000
+     URL   : https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/
+  3. The government squeezes in one more startup stake before 2027
      Fecha : Fri, 01 Jan 2027 00:27:13 +0000
      URL   : https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/
-  2. AI is coming up with math that even experts find strange
-     Fecha : Thu, 31 Dec 2026 19:27:58 +0000
-     URL   : https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
-  3. The AI graveyard: a running list of projects and startups that didn’t make it
-     Fecha : Thu, 31 Dec 2026 18:30:00 +0000
-     URL   : https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
 
   [Product Hunt]
   https://www.producthunt.com/feed
   ·····························································
-  1. Skope
-     Fecha : 2026-12-31T00:56:40-08:00
-     URL   : https://www.producthunt.com/products/skope-4
-  2. Omi TeamUp
-     Fecha : 2026-12-31T06:42:42-08:00
-     URL   : https://www.producthunt.com/products/omi-teamup
-  3. Graphify
-     Fecha : 2026-12-31T08:40:49-08:00
-     URL   : https://www.producthunt.com/products/graphify-4
+  1. Repertoire
+     Fecha : 2026-12-30T11:12:23-08:00
+     URL   : https://www.producthunt.com/products/repertoire-2
+  2. Lusor
+     Fecha : 2027-01-01T14:18:37-08:00
+     URL   : https://www.producthunt.com/products/lusor
+  3. Fluid
+     Fecha : 2027-01-01T14:31:46-08:00
+     URL   : https://www.producthunt.com/products/fluid-8
 
   [The Verge – AI]
   https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
   ·····························································
-  1. Meet the new tech laws of 2027
+  1. Plaud says a hacker may have accessed your private recordings and conversations
+     Fecha : 2027-01-01T16:08:31-05:00
+     URL   : https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+  2. Anthropic says it ‘unintentionally’ sent chat and location data to a third party
+     Fecha : 2027-01-01T11:56:47-05:00
+     URL   : https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+  3. Meet the new tech laws of 2027
      Fecha : 2027-01-01T08:00:00-05:00
      URL   : https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
-  2. 2026’s biggest power play
-     Fecha : 2026-12-31T07:00:00-05:00
-     URL   : https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
-  3. Google’s Gemini AI code breach is being investigated by the FBI
-     Fecha : 2026-12-30T09:28:47-05:00
-     URL   : https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
 
 ═════════════════════════════════════════════════════════════════
   2.  TITULARES RECIENTES DE COMPETIDORES
@@ -79,5 +79,5 @@
   1. [Error: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?]
 
 ═════════════════════════════════════════════════════════════════
-  Fin del reporte  ·  2027-01-01  16:30:44
+  Fin del reporte  ·  2027-01-02  15:14:22
 ═════════════════════════════════════════════════════════════════
